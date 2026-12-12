@@ -196,6 +196,11 @@ PublishScripts/
 *.nupkg
 # NuGet Symbol Packages
 *.snupkg
+
+# Local SQLite databases and journal files must not be committed.
+*.db
+*.db-shm
+*.db-wal
 # The packages folder can be ignored because of Package Restore
 **/[Pp]ackages/*
 # except build/, which is used as an MSBuild target.
